@@ -1,0 +1,527 @@
+{
+  "host": "http://127.0.0.1:4179",
+  "started": "2026-12-16T12:41:51.600Z",
+  "sizes": [
+    [
+      320,
+      640
+    ],
+    [
+      360,
+      800
+    ],
+    [
+      375,
+      844
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      430,
+      900
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "screens": [
+    "lv-home-390",
+    "lv-home-768",
+    "lv-home-1440",
+    "lv-home-full",
+    "lv-menu-390",
+    "lv-menu-768",
+    "lv-menu-1440",
+    "lv-visit-390",
+    "lv-visit-768",
+    "lv-visit-1440",
+    "en-home-390",
+    "en-home-768",
+    "en-home-1440",
+    "en-menu-390",
+    "en-menu-768",
+    "en-menu-1440",
+    "en-story-390",
+    "en-story-768",
+    "en-story-1440",
+    "en-atmosphere-390",
+    "en-atmosphere-768",
+    "en-atmosphere-1440",
+    "en-visit-390",
+    "en-visit-768",
+    "en-visit-1440",
+    "ru-home-390",
+    "ru-home-768",
+    "ru-home-1440",
+    "ru-menu-390",
+    "ru-menu-768",
+    "ru-menu-1440",
+    "ru-visit-390",
+    "ru-visit-768",
+    "ru-visit-1440",
+    "tr-home-390",
+    "tr-home-768",
+    "tr-home-1440",
+    "tr-menu-390",
+    "tr-menu-768",
+    "tr-menu-1440",
+    "tr-visit-390",
+    "tr-visit-768",
+    "tr-visit-1440",
+    "breakfast-platter-1",
+    "breakfast-platter-2",
+    "breakfast-platter-4",
+    "mixed-grill-1",
+    "mixed-grill-2",
+    "mixed-grill-4",
+    "ru-grill-mobile"
+  ],
+  "overflow": [],
+  "issues": [],
+  "engines": {
+    "chromium": {
+      "version": "160.0.8195.19",
+      "pages": 20,
+      "layouts": 220
+    },
+    "webkit": {
+      "version": "27.2",
+      "pages": 20,
+      "layouts": 40
+    }
+  },
+  "axe": [
+    {
+      "name": "lv-home-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-home-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-menu-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-menu-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-story-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-story-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-atmosphere-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-atmosphere-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-visit-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "lv-visit-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-home-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-home-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-menu-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-menu-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-story-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-story-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-atmosphere-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-atmosphere-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-visit-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "en-visit-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-home-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-home-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-menu-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-menu-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-story-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-story-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-atmosphere-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-atmosphere-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-visit-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "ru-visit-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-home-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-home-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-menu-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-menu-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-story-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-story-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-atmosphere-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-atmosphere-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-visit-390",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "tr-visit-1440",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "dish-dialog",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    },
+    {
+      "name": "mobile-drawer",
+      "version": "4.14.1",
+      "manual": [
+        "color-contrast"
+      ],
+      "violations": []
+    }
+  ],
+  "links": [
+    "#main",
+    "/lv/",
+    "/lv/menu",
+    "/lv/story",
+    "/lv/atmosphere",
+    "/lv/visit",
+    "tel:+37128774954",
+    "#sofra",
+    "https://www.google.com/maps/search/?api=1&query=The+Sofra+Terbatas+iela+20+Riga",
+    "/lv/menu?category=meze&dish=hummus",
+    "/lv/menu?category=grill&dish=mixed-grill",
+    "/lv/menu?category=drinks&dish=tea",
+    "/lv/menu?category=breakfast&dish=breakfast-platter&guests=2",
+    "/lv/menu?category=grill&dish=adana",
+    "/lv/menu?category=oven&dish=kavurma-pide",
+    "/lv/menu?category=home-style&dish=manti",
+    "/lv/menu?category=desserts",
+    "/lv/menu?category=drinks",
+    "https://www.instagram.com/thesofralv/",
+    "https://www.tiktok.com/@thesofra",
+    "/lv/#sofra",
+    "/en/",
+    "/en/menu",
+    "/en/story",
+    "/en/atmosphere",
+    "/en/visit",
+    "/en/menu?category=meze&dish=hummus",
+    "/en/menu?category=grill&dish=mixed-grill",
+    "/en/menu?category=drinks&dish=tea",
+    "/en/menu?category=breakfast&dish=breakfast-platter&guests=2",
+    "/en/menu?category=grill&dish=adana",
+    "/en/menu?category=oven&dish=kavurma-pide",
+    "/en/menu?category=home-style&dish=manti",
+    "/en/menu?category=desserts",
+    "/en/menu?category=drinks",
+    "/en/#sofra",
+    "/ru/",
+    "/ru/menu",
+    "/ru/story",
+    "/ru/atmosphere",
+    "/ru/visit",
+    "/ru/menu?category=meze&dish=hummus",
+    "/ru/menu?category=grill&dish=mixed-grill",
+    "/ru/menu?category=drinks&dish=tea",
+    "/ru/menu?category=breakfast&dish=breakfast-platter&guests=2",
+    "/ru/menu?category=grill&dish=adana",
+    "/ru/menu?category=oven&dish=kavurma-pide",
+    "/ru/menu?category=home-style&dish=manti",
+    "/ru/menu?category=desserts",
+    "/ru/menu?category=drinks",
+    "/ru/#sofra",
+    "/tr/",
+    "/tr/menu",
+    "/tr/story",
+    "/tr/atmosphere",
+    "/tr/visit",
+    "/tr/menu?category=meze&dish=hummus",
+    "/tr/menu?category=grill&dish=mixed-grill",
+    "/tr/menu?category=drinks&dish=tea",
+    "/tr/menu?category=breakfast&dish=breakfast-platter&guests=2",
+    "/tr/menu?category=grill&dish=adana",
+    "/tr/menu?category=oven&dish=kavurma-pide",
+    "/tr/menu?category=home-style&dish=manti",
+    "/tr/menu?category=desserts",
+    "/tr/menu?category=drinks",
+    "/tr/#sofra"
+  ],
+  "checks": [
+    "chromium interactions",
+    "webkit interactions"
+  ],
+  "seconds": 25.531
+}

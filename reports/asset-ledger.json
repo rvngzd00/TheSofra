@@ -1,0 +1,549 @@
+{
+  "origin": "OpenAI built-in imagegen, prompts in art-prompts.json",
+  "classification": "Generated food and table illustrations. No actual venue or portion photography.",
+  "permission": "Private concept, publication and owner review pending",
+  "images": [
+    {
+      "path": "public/assets/food/hummus-620.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "hummus",
+      "width": 620,
+      "height": 620,
+      "size": 86298,
+      "alt": {
+        "lv": "Humoss keramikas traukā",
+        "en": "Hummus in a ceramic bowl",
+        "ru": "Хумус в керамической миске",
+        "tr": "Seramik kâsede humus"
+      }
+    },
+    {
+      "path": "public/assets/food/hummus-420.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "hummus",
+      "width": 420,
+      "height": 420,
+      "size": 49844,
+      "alt": {
+        "lv": "Humoss keramikas traukā",
+        "en": "Hummus in a ceramic bowl",
+        "ru": "Хумус в керамической миске",
+        "tr": "Seramik kâsede humus"
+      }
+    },
+    {
+      "path": "public/assets/food/lentil-620.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "lentil",
+      "width": 620,
+      "height": 620,
+      "size": 66540,
+      "alt": {
+        "lv": "Lēcu zupa un citrona daiviņa",
+        "en": "Lentil soup beside a wedge of lemon",
+        "ru": "Чечевичный суп и долька лимона",
+        "tr": "Limon dilimiyle mercimek çorbası"
+      }
+    },
+    {
+      "path": "public/assets/food/lentil-420.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "lentil",
+      "width": 420,
+      "height": 420,
+      "size": 38296,
+      "alt": {
+        "lv": "Lēcu zupa un citrona daiviņa",
+        "en": "Lentil soup beside a wedge of lemon",
+        "ru": "Чечевичный суп и долька лимона",
+        "tr": "Limon dilimiyle mercimek çorbası"
+      }
+    },
+    {
+      "path": "public/assets/food/guvec-620.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "guvec",
+      "width": 620,
+      "height": 620,
+      "size": 87122,
+      "alt": {
+        "lv": "Jēra sautējums māla traukā",
+        "en": "Lamb stew in a clay pot",
+        "ru": "Баранина в глиняном горшочке",
+        "tr": "Toprak kapta kuzu güveç"
+      }
+    },
+    {
+      "path": "public/assets/food/guvec-420.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "guvec",
+      "width": 420,
+      "height": 420,
+      "size": 47894,
+      "alt": {
+        "lv": "Jēra sautējums māla traukā",
+        "en": "Lamb stew in a clay pot",
+        "ru": "Баранина в глиняном горшочке",
+        "tr": "Toprak kapta kuzu güveç"
+      }
+    },
+    {
+      "path": "public/assets/food/coffee-620.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "coffee",
+      "width": 620,
+      "height": 620,
+      "size": 74806,
+      "alt": {
+        "lv": "Turku kafija un vara džezva",
+        "en": "Turkish coffee with a copper cezve",
+        "ru": "Турецкий кофе и медная джезва",
+        "tr": "Türk kahvesi ve bakır cezve"
+      }
+    },
+    {
+      "path": "public/assets/food/coffee-420.webp",
+      "source": "exec-e0b25cda-b22d-4127-bd3a-24a8f13aca2e.png",
+      "purpose": "coffee",
+      "width": 420,
+      "height": 420,
+      "size": 44534,
+      "alt": {
+        "lv": "Turku kafija un vara džezva",
+        "en": "Turkish coffee with a copper cezve",
+        "ru": "Турецкий кофе и медная джезва",
+        "tr": "Türk kahvesi ve bakır cezve"
+      }
+    },
+    {
+      "path": "public/assets/food/feast-1992.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "feast",
+      "width": 1992,
+      "height": 941,
+      "size": 348100,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/feast-1280.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "feast",
+      "width": 1280,
+      "height": 605,
+      "size": 177246,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/feast-1672.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "feast",
+      "width": 1672,
+      "height": 790,
+      "size": 266768,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/breakfast-620.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "breakfast",
+      "width": 620,
+      "height": 620,
+      "size": 118386,
+      "alt": {
+        "lv": "Menemens, sezama kliņģeris un tēja",
+        "en": "Menemen, sesame simit and tea",
+        "ru": "Менемен, симит и чай",
+        "tr": "Menemen, simit ve çay"
+      }
+    },
+    {
+      "path": "public/assets/food/breakfast-420.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "breakfast",
+      "width": 420,
+      "height": 420,
+      "size": 64126,
+      "alt": {
+        "lv": "Menemens, sezama kliņģeris un tēja",
+        "en": "Menemen, sesame simit and tea",
+        "ru": "Менемен, симит и чай",
+        "tr": "Menemen, simit ve çay"
+      }
+    },
+    {
+      "path": "public/assets/food/pide-620.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "pide",
+      "width": 620,
+      "height": 620,
+      "size": 116930,
+      "alt": {
+        "lv": "Zeltaina pide uz koka dēlīša",
+        "en": "Golden pide on a wooden board",
+        "ru": "Румяное пиде на деревянной доске",
+        "tr": "Ahşap tahta üzerinde kızarmış pide"
+      }
+    },
+    {
+      "path": "public/assets/food/pide-420.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "pide",
+      "width": 420,
+      "height": 420,
+      "size": 63246,
+      "alt": {
+        "lv": "Zeltaina pide uz koka dēlīša",
+        "en": "Golden pide on a wooden board",
+        "ru": "Румяное пиде на деревянной доске",
+        "tr": "Ahşap tahta üzerinde kızarmış pide"
+      }
+    },
+    {
+      "path": "public/assets/food/manti-620.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "manti",
+      "width": 620,
+      "height": 620,
+      "size": 107282,
+      "alt": {
+        "lv": "Kayseri pelmeņi ar mērci",
+        "en": "Kayseri dumplings with sauce",
+        "ru": "Манты по-кайсерийски с соусом",
+        "tr": "Soslu Kayseri mantısı"
+      }
+    },
+    {
+      "path": "public/assets/food/manti-420.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "manti",
+      "width": 420,
+      "height": 420,
+      "size": 59552,
+      "alt": {
+        "lv": "Kayseri pelmeņi ar mērci",
+        "en": "Kayseri dumplings with sauce",
+        "ru": "Манты по-кайсерийски с соусом",
+        "tr": "Soslu Kayseri mantısı"
+      }
+    },
+    {
+      "path": "public/assets/food/kunefe-620.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "kunefe",
+      "width": 620,
+      "height": 620,
+      "size": 115774,
+      "alt": {
+        "lv": "Zeltains künefe ar saldējumu",
+        "en": "Golden künefe with ice cream",
+        "ru": "Золотистое кюнефе с мороженым",
+        "tr": "Dondurmalı künefe"
+      }
+    },
+    {
+      "path": "public/assets/food/kunefe-420.webp",
+      "source": "exec-fc7df958-9e1d-4a3a-a3f7-3743a3d8f50b.png",
+      "purpose": "kunefe",
+      "width": 420,
+      "height": 420,
+      "size": 63528,
+      "alt": {
+        "lv": "Zeltains künefe ar saldējumu",
+        "en": "Golden künefe with ice cream",
+        "ru": "Золотистое кюнефе с мороженым",
+        "tr": "Dondurmalı künefe"
+      }
+    },
+    {
+      "path": "public/assets/food/sweets-1536.webp",
+      "source": "exec-c4ae178a-e5ef-4a2f-a131-506c6e30f7a9.png",
+      "purpose": "sweets",
+      "width": 1536,
+      "height": 1024,
+      "size": 213784,
+      "alt": {
+        "lv": "Turku tēja un pistāciju baklava",
+        "en": "Turkish tea and pistachio baklava",
+        "ru": "Турецкий чай и пахлава с фисташками",
+        "tr": "Türk çayı ve fıstıklı baklava"
+      }
+    },
+    {
+      "path": "public/assets/food/sweets-520.webp",
+      "source": "exec-c4ae178a-e5ef-4a2f-a131-506c6e30f7a9.png",
+      "purpose": "sweets",
+      "width": 520,
+      "height": 347,
+      "size": 41858,
+      "alt": {
+        "lv": "Turku tēja un pistāciju baklava",
+        "en": "Turkish tea and pistachio baklava",
+        "ru": "Турецкий чай и пахлава с фисташками",
+        "tr": "Türk çayı ve fıstıklı baklava"
+      }
+    },
+    {
+      "path": "public/assets/food/sweets-960.webp",
+      "source": "exec-c4ae178a-e5ef-4a2f-a131-506c6e30f7a9.png",
+      "purpose": "sweets",
+      "width": 960,
+      "height": 640,
+      "size": 108028,
+      "alt": {
+        "lv": "Turku tēja un pistāciju baklava",
+        "en": "Turkish tea and pistachio baklava",
+        "ru": "Турецкий чай и пахлава с фисташками",
+        "tr": "Türk çayı ve fıstıklı baklava"
+      }
+    },
+    {
+      "path": "public/assets/food/fire-1536.webp",
+      "source": "exec-5501b82a-ce4b-4942-9b43-002afa2cf5aa.png",
+      "purpose": "fire",
+      "width": 1536,
+      "height": 1024,
+      "size": 241036,
+      "alt": {
+        "lv": "Adana kebabi uz kvēlojošām oglēm",
+        "en": "Adana kebabs over glowing coals",
+        "ru": "Адана-кебаб на раскалённых углях",
+        "tr": "Közde Adana kebap"
+      }
+    },
+    {
+      "path": "public/assets/food/fire-520.webp",
+      "source": "exec-5501b82a-ce4b-4942-9b43-002afa2cf5aa.png",
+      "purpose": "fire",
+      "width": 520,
+      "height": 347,
+      "size": 47204,
+      "alt": {
+        "lv": "Adana kebabi uz kvēlojošām oglēm",
+        "en": "Adana kebabs over glowing coals",
+        "ru": "Адана-кебаб на раскалённых углях",
+        "tr": "Közde Adana kebap"
+      }
+    },
+    {
+      "path": "public/assets/food/fire-960.webp",
+      "source": "exec-5501b82a-ce4b-4942-9b43-002afa2cf5aa.png",
+      "purpose": "fire",
+      "width": 960,
+      "height": 640,
+      "size": 122356,
+      "alt": {
+        "lv": "Adana kebabi uz kvēlojošām oglēm",
+        "en": "Adana kebabs over glowing coals",
+        "ru": "Адана-кебаб на раскалённых углях",
+        "tr": "Közde Adana kebap"
+      }
+    },
+    {
+      "path": "public/assets/food/sharing-1024.webp",
+      "source": "exec-25f38893-bf22-4471-a8ad-ee7732f08a1c.png",
+      "purpose": "sharing",
+      "width": 1024,
+      "height": 1280,
+      "size": 207464,
+      "alt": {
+        "lv": "Rokas lauž siltu maizi virs uzkodu traukiem",
+        "en": "Hands breaking warm bread over bowls of meze",
+        "ru": "Руки разламывают тёплый хлеб над тарелками с мезе",
+        "tr": "Mezelerin üzerinde sıcak ekmeği bölen eller"
+      }
+    },
+    {
+      "path": "public/assets/food/sharing-520.webp",
+      "source": "exec-25f38893-bf22-4471-a8ad-ee7732f08a1c.png",
+      "purpose": "sharing",
+      "width": 520,
+      "height": 650,
+      "size": 78140,
+      "alt": {
+        "lv": "Rokas lauž siltu maizi virs uzkodu traukiem",
+        "en": "Hands breaking warm bread over bowls of meze",
+        "ru": "Руки разламывают тёплый хлеб над тарелками с мезе",
+        "tr": "Mezelerin üzerinde sıcak ekmeği bölen eller"
+      }
+    },
+    {
+      "path": "public/assets/food/grill-940.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "grill",
+      "width": 940,
+      "height": 800,
+      "size": 229082,
+      "alt": {
+        "lv": "Grilēti iesmi ar dārzeņiem",
+        "en": "Grilled skewers and vegetables",
+        "ru": "Шашлык и овощи",
+        "tr": "Izgara şiş ve sebzeler"
+      }
+    },
+    {
+      "path": "public/assets/food/grill-520.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "grill",
+      "width": 520,
+      "height": 443,
+      "size": 89852,
+      "alt": {
+        "lv": "Grilēti iesmi ar dārzeņiem",
+        "en": "Grilled skewers and vegetables",
+        "ru": "Шашлык и овощи",
+        "tr": "Izgara şiş ve sebzeler"
+      }
+    },
+    {
+      "path": "public/assets/food/mobile-820.avif",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "mobile hero",
+      "width": 820,
+      "height": 603,
+      "size": 55034,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/mobile-1200.avif",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "mobile hero",
+      "width": 1200,
+      "height": 882,
+      "size": 99039,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/mobile-640.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "mobile hero",
+      "width": 640,
+      "height": 471,
+      "size": 86300,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/food/mobile-1100.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "mobile hero",
+      "width": 1100,
+      "height": 809,
+      "size": 206458,
+      "alt": {
+        "lv": "Turku grila plate ar maizi, humosu un tēju",
+        "en": "Turkish mixed grill with bread, hummus and tea",
+        "ru": "Турецкое мясное ассорти с хлебом, хумусом и чаем",
+        "tr": "Ekmek, humus ve çay eşliğinde karışık ızgara"
+      }
+    },
+    {
+      "path": "public/assets/table/breakfast.webp",
+      "source": "exec-64fb350a-2654-42c7-91eb-8843109f09a7.png",
+      "purpose": "planner breakfast",
+      "width": 476,
+      "height": 470,
+      "size": 82238,
+      "alt": {
+        "lv": "Klājums izvēlētajam viesu skaitam",
+        "en": "Table set for the selected number of guests",
+        "ru": "Сервировка для выбранного числа гостей",
+        "tr": "Seçilen kişi sayısına göre sofra düzeni"
+      }
+    },
+    {
+      "path": "public/assets/table/grill.webp",
+      "source": "exec-64fb350a-2654-42c7-91eb-8843109f09a7.png",
+      "purpose": "planner grill",
+      "width": 476,
+      "height": 470,
+      "size": 83842,
+      "alt": {
+        "lv": "Klājums izvēlētajam viesu skaitam",
+        "en": "Table set for the selected number of guests",
+        "ru": "Сервировка для выбранного числа гостей",
+        "tr": "Seçilen kişi sayısına göre sofra düzeni"
+      }
+    },
+    {
+      "path": "public/assets/table/plate.webp",
+      "source": "exec-64fb350a-2654-42c7-91eb-8843109f09a7.png",
+      "purpose": "planner plate",
+      "width": 226,
+      "height": 229,
+      "size": 18080,
+      "alt": {
+        "lv": "Klājums izvēlētajam viesu skaitam",
+        "en": "Table set for the selected number of guests",
+        "ru": "Сервировка для выбранного числа гостей",
+        "tr": "Seçilen kişi sayısına göre sofra düzeni"
+      }
+    },
+    {
+      "path": "public/assets/table/glass.webp",
+      "source": "exec-64fb350a-2654-42c7-91eb-8843109f09a7.png",
+      "purpose": "planner glass",
+      "width": 226,
+      "height": 229,
+      "size": 18110,
+      "alt": {
+        "lv": "Klājums izvēlētajam viesu skaitam",
+        "en": "Table set for the selected number of guests",
+        "ru": "Сервировка для выбранного числа гостей",
+        "tr": "Seçilen kişi sayısına göre sofra düzeni"
+      }
+    },
+    {
+      "path": "public/assets/table/walnut.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "tabletop texture",
+      "width": 594,
+      "height": 416,
+      "size": 25938,
+      "alt": "decorative"
+    },
+    {
+      "path": "public/assets/food/tulip.webp",
+      "source": "exec-fef6db20-fef9-4f6c-aaca-dc257d848133.png",
+      "purpose": "foreground tea glass",
+      "width": 360,
+      "height": 450,
+      "size": 16186,
+      "alt": "decorative"
+    }
+  ],
+  "brand": "public/assets/brand/weave.svg original ornamental motif. Typographic name. Not an official logo.",
+  "other": [
+    "public/weave.svg and public/grain.svg retained project ornaments",
+    "Cormorant Garamond and Noto Sans via Fontsource, OFL in public/fonts",
+    "Lucide, public/icons-LICENSE.txt"
+  ]
+}

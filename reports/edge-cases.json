@@ -1,0 +1,27 @@
+[
+  [
+    "2026-11-30T21:59",
+    "hidden"
+  ],
+  [
+    "2026-12-01T10:00",
+    "now"
+  ],
+  [
+    "2026-12-01T14:00",
+    "schedule"
+  ],
+  [
+    "2026-12-04T11:00",
+    "schedule"
+  ],
+  [
+    "2027-01-01T00:00",
+    "hidden"
+  ],
+  "lv small-screen navigation, dialog focus cycle, history and reload",
+  "en small-screen navigation, dialog focus cycle, history and reload",
+  "ru small-screen navigation, dialog focus cycle, history and reload",
+  "tr small-screen navigation, dialog focus cycle, history and reload",
+  "intentional artwork failure and menu fallback"
+]

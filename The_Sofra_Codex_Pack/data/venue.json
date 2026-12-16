@@ -1,0 +1,78 @@
+{
+  "name": "The Sofra",
+  "address": "Tērbatas iela 20, Rīga, Latvia",
+  "postalCodeCandidate": "LV-1011",
+  "phoneCandidate": "+37128774954",
+  "timezone": "Europe/Riga",
+  "hours": {
+    "Monday": null,
+    "Tuesday": [
+      "11:00",
+      "22:00"
+    ],
+    "Wednesday": [
+      "11:00",
+      "22:00"
+    ],
+    "Thursday": [
+      "11:00",
+      "22:00"
+    ],
+    "Friday": [
+      "11:00",
+      "22:00"
+    ],
+    "Saturday": [
+      "11:00",
+      "22:00"
+    ],
+    "Sunday": [
+      "11:00",
+      "22:00"
+    ]
+  },
+  "instagram": "https://www.instagram.com/thesofralv/",
+  "tiktokCandidate": "https://www.tiktok.com/@thesofra",
+  "directions": "https://www.google.com/maps/search/?api=1&query=The+Sofra+Terbatas+iela+20+Riga",
+  "verifiedAt": "2026-12-16",
+  "ownerApproved": false,
+  "publicLaunchAllowed": false,
+  "reservation": {
+    "mode": "call",
+    "providerUrl": null,
+    "formSubmissionEnabled": false
+  },
+  "delivery": {
+    "wolt": null,
+    "bolt": null
+  },
+  "campaign": {
+    "id": "december-lunch-2026",
+    "starts": "2026-12-01",
+    "ends": "2026-12-31",
+    "weekdays": [
+      2,
+      3,
+      4
+    ],
+    "weekdayConvention": "ISO Monday=1",
+    "hours": [
+      "12:00",
+      "16:00"
+    ],
+    "timezone": "Europe/Riga",
+    "source": "S1 30 November 2026 mirror post",
+    "price": null,
+    "ownerApproved": false
+  },
+  "dietaryClaims": {
+    "halal": "historical banner advertises; confirm current status",
+    "alcoholFree": "historical banner advertises; confirm current status"
+  },
+  "sources": [
+    "S1",
+    "S7",
+    "S8"
+  ],
+  "notes": "Public research only. Confirm phone, postcode, current and holiday hours, all claims, links and menu before release."
+}

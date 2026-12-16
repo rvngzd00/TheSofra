@@ -1,0 +1,191 @@
+{
+  "status": "research references only; no image files downloaded, rights not granted",
+  "sourceImages": [
+    {
+      "id": "banner",
+      "url": "https://menu02.restaurantguru.com/m3/The-Sofra-Restaurant-menu-htd.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "street-menu",
+      "url": "https://menu02.restaurantguru.com/m3/menu-The-Sofra-40l-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "breakfast",
+      "url": "https://menu02.restaurantguru.com/m3/The-Sofra-Restaurant-menu-qoj-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "meze",
+      "url": "https://menu02.restaurantguru.com/m3/menu-The-Sofra-Restaurant-ynp.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "meze2",
+      "url": "https://menu02.restaurantguru.com/m3/The-Sofra-menu-yrf-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "grill",
+      "url": "https://menu02.restaurantguru.com/m3/The-Sofra-Riga-menu-4o9.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "grill2",
+      "url": "https://menu02.restaurantguru.com/m3/Restaurant-The-Sofra-menu-2j4-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "oven",
+      "url": "https://menu02.restaurantguru.com/m3/menu-The-Sofra-Restaurant-ju3-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "clay",
+      "url": "https://menu02.restaurantguru.com/m3/menu-Restaurant-The-Sofra-ctp-1.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "home",
+      "url": "https://menu02.restaurantguru.com/m3/Riga-The-Sofra-menu-g7q.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "dessert",
+      "url": "https://menu02.restaurantguru.com/m3/menu-Restaurant-The-Sofra-x0v.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "drink",
+      "url": "https://menu02.restaurantguru.com/m3/menu-The-Sofra-p1a.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "sherbet",
+      "url": "https://menu02.restaurantguru.com/m3/menu-The-Sofra-Riga-2ci.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "allergens",
+      "url": "https://menu02.restaurantguru.com/m3/menu-Riga-The-Sofra-4bw.jpg",
+      "status": "public reference; owner permission required for reuse"
+    },
+    {
+      "id": "kids",
+      "url": "https://menu02.restaurantguru.com/m3/Restaurant-The-Sofra-menu-zde.jpg",
+      "status": "public reference; owner permission required for reuse"
+    }
+  ],
+  "socialReferences": [
+    "https://www.instagram.com/thesofralv/",
+    "https://www.tiktok.com/@thesofra",
+    "https://www.youtube.com/watch?v=e4DyycEbyZo",
+    "https://www.restaurants10.com/LV/Riga/971273002727970/The-Sofra"
+  ],
+  "requiredShots": [
+    {
+      "id": "hero",
+      "brief": "Actual shared table, landscape 3:2, food and real surroundings, no patron faces",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "breakfast-1",
+      "brief": "Real breakfast for one, matched 45-degree or top-down angle",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "breakfast-2",
+      "brief": "Real breakfast for two, same light and camera scale",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "breakfast-4",
+      "brief": "Real breakfast for four, same light and camera scale",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "grill-1",
+      "brief": "Actual Sofra mixed grill for one",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "grill-2",
+      "brief": "Actual Sofra mixed grill for two",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "grill-4",
+      "brief": "Actual Sofra mixed grill for four",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "logo",
+      "brief": "Owner SVG or transparent PNG; no recreation presented as official",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "exterior",
+      "brief": "Tērbatas iela 20 frontage, readable signage",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "interior-wide",
+      "brief": "Real dining room wide, uncluttered, actual furniture",
+      "priority": "P0",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "interior-detail",
+      "brief": "Actual table/ceramics/light and real textures",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "fire",
+      "brief": "Actual grill/prep, approved staff privacy",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "pide",
+      "brief": "Actual baked pide on serving board",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "tea",
+      "brief": "Actual Turkish tea, copper service if present",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "dessert",
+      "brief": "Actual künefe or baklava plating",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    },
+    {
+      "id": "lunch",
+      "brief": "Current campaign original graphic or dish photos",
+      "priority": "P1",
+      "status": "missing; obtain approved original"
+    }
+  ],
+  "rules": [
+    "No unrelated restaurants, no AI-generated fake venue photos, no screenshots of menu pages as hero.",
+    "If owner grants rights, download original local files with provenance and verify dimensions. Do not hotlink.",
+    "If no photos are accessible, build functional table controls and editorial typography; use only licensed illustrative food imagery clearly labeled as illustrative, never real venue. Mark visual demo incomplete until real P0 assets.",
+    "AI support only abstract texture, subtle motif exploration or clearly marked dish illustration with no false portion claim. Do not invent interior.",
+    "Record source, creator, permission, dimensions, crop and alt in asset ledger; no unapproved publication."
+  ]
+}

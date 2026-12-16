@@ -1,0 +1,1723 @@
+{
+  "status": "historical menu transcription, 4-language draft names; not complete/current official menu; confirm every item and price; no dietary/allergen inferences",
+  "items": [
+    {
+      "id": "breakfast-platter",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Turku brokastu izlase",
+        "en": "Turkish breakfast platter",
+        "ru": "Турецкий завтрак",
+        "tr": "Türk kahvaltısı"
+      },
+      "currency": "EUR",
+      "historicalPrice": null,
+      "variants": [
+        {
+          "guests": 1,
+          "historicalPrice": 7.95
+        },
+        {
+          "guests": 2,
+          "historicalPrice": 14.99
+        },
+        {
+          "guests": 4,
+          "historicalPrice": 29.9
+        }
+      ],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sucuk-omelette",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Omlete ar turku desu sudžuku",
+        "en": "Sucuk omelette",
+        "ru": "Омлет с суджуком",
+        "tr": "Sucuklu omlet"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cheese-omelette",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Siera omlete",
+        "en": "Cheese omelette",
+        "ru": "Омлет с сыром",
+        "tr": "Peynirli omlet"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "menemen",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Dārzeņu omlete Menemen",
+        "en": "Menemen",
+        "ru": "Менемен",
+        "tr": "Menemen"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kavurma-eggs",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Olas ar ceptu liellopa gaļu",
+        "en": "Eggs with kavurma",
+        "ru": "Яйца с кавурмой",
+        "tr": "Kavurmalı yumurta"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sigara-borek",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Sigara börek",
+        "en": "Sigara börek",
+        "ru": "Сигара бёрек",
+        "tr": "Sigara böreği"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "simit",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Simit",
+        "en": "Simit",
+        "ru": "Симит",
+        "tr": "Simit"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "su-borek",
+      "category": "breakfast",
+      "sourceImageId": "breakfast",
+      "names": {
+        "lv": "Su börek",
+        "en": "Su börek",
+        "ru": "Су бёрек",
+        "tr": "Su böreği"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "halloumi",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Halloumi salāti",
+        "en": "Halloumi salad",
+        "ru": "Салат с халлуми",
+        "tr": "Hellim salatası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "green-salad",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Zaļie salāti",
+        "en": "Green salad",
+        "ru": "Зелёный салат",
+        "tr": "Yeşil salata"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chef-salad",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Šefpavāra salāti",
+        "en": "Chef’s salad",
+        "ru": "Салат от шефа",
+        "tr": "Şef salatası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "gavurdagi",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Gavurdağ salāti",
+        "en": "Gavurdağ salad",
+        "ru": "Салат Гавурдагы",
+        "tr": "Gavurdağı salatası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "acili-ezme",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Pikantā tomātu pasta Acılı ezme",
+        "en": "Acılı ezme",
+        "ru": "Аджылы эзме",
+        "tr": "Acılı ezme"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "hummus",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Humoss",
+        "en": "Hummus",
+        "ru": "Хумус",
+        "tr": "Humus"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "haydari",
+      "category": "meze",
+      "sourceImageId": "meze",
+      "names": {
+        "lv": "Haydari",
+        "en": "Haydari",
+        "ru": "Хайдари",
+        "tr": "Haydari"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "babaganoush",
+      "category": "meze",
+      "sourceImageId": "meze2",
+      "names": {
+        "lv": "Babaganušs ar baklažānu",
+        "en": "Baba ghanoush",
+        "ru": "Бабагануш",
+        "tr": "Babagannuş"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cig-kofte",
+      "category": "meze",
+      "sourceImageId": "meze2",
+      "names": {
+        "lv": "Çiğ köfte ar salātiem",
+        "en": "Çiğ köfte with salad",
+        "ru": "Чи кёфте с салатом",
+        "tr": "Salatalı çiğ köfte"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "falafel",
+      "category": "meze",
+      "sourceImageId": "meze2",
+      "names": {
+        "lv": "Falafela plate",
+        "en": "Falafel platter",
+        "ru": "Тарелка фалафеля",
+        "tr": "Falafel tabağı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kelle-paca",
+      "category": "soups",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Kelle paça zupa",
+        "en": "Kelle paça soup",
+        "ru": "Суп келле пача",
+        "tr": "Kelle paça çorbası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lentil",
+      "category": "soups",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Lēcu zupa",
+        "en": "Lentil soup",
+        "ru": "Чечевичный суп",
+        "tr": "Mercimek çorbası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sarma",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Pildītas vīnogu lapas ar olīveļļu",
+        "en": "Stuffed vine leaves",
+        "ru": "Фаршированные виноградные листья",
+        "tr": "Zeytinyağlı yaprak sarma"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "manti",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Kayseri pelmeņi Mantı",
+        "en": "Kayseri mantı",
+        "ru": "Кайсери манты",
+        "tr": "Kayseri mantısı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.95,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kuru-fasulye",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Baltās pupiņas Kuru fasulye",
+        "en": "Kuru fasulye",
+        "ru": "Куру фасулье",
+        "tr": "Kuru fasulye"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "tantuni",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Tantuni maizē",
+        "en": "Tantuni in bread",
+        "ru": "Тантуни в хлебе",
+        "tr": "Ekmek arası tantuni"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lamb-tandir",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "Jēra tandīrs māla traukā",
+        "en": "Lamb tandır",
+        "ru": "Тандыр из баранины",
+        "tr": "Kuzu tandır"
+      },
+      "currency": "EUR",
+      "historicalPrice": 16.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "icli-kofte",
+      "category": "home-style",
+      "sourceImageId": "home",
+      "names": {
+        "lv": "İçli köfte",
+        "en": "İçli köfte",
+        "ru": "Ичли кёфте",
+        "tr": "İçli köfte"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kavurma-pide",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Sofra īpašā pide Kavurma",
+        "en": "Sofra kavurma pide",
+        "ru": "Пиде Софра с кавурмой",
+        "tr": "Sofra kavurmalı pide"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cheese-pide",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Siera pide",
+        "en": "Cheese pide",
+        "ru": "Пиде с сыром",
+        "tr": "Peynirli pide"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "spinach-pide",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Spinātu pide",
+        "en": "Spinach pide",
+        "ru": "Пиде со шпинатом",
+        "tr": "Ispanaklı pide"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sucuk-pide",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Pide ar turku desu sudžuku",
+        "en": "Sucuk pide",
+        "ru": "Пиде с суджуком",
+        "tr": "Sucuklu pide"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lahmacun",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Lahmadžuns, pikants vai maigs",
+        "en": "Lahmacun, spicy or mild",
+        "ru": "Лахмаджун, острый или мягкий",
+        "tr": "Lahmacun, acılı veya acısız"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kusbasi-pide",
+      "category": "oven",
+      "sourceImageId": "oven",
+      "names": {
+        "lv": "Kuşbaşı pide",
+        "en": "Kuşbaşı pide",
+        "ru": "Пиде кушбаши",
+        "tr": "Kuşbaşı pide"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "adana",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Adana kebabs",
+        "en": "Adana kebab",
+        "ru": "Адана кебаб",
+        "tr": "Adana kebap"
+      },
+      "currency": "EUR",
+      "historicalPrice": 12.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "urfa",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Urfa kebabs",
+        "en": "Urfa kebab",
+        "ru": "Урфа кебаб",
+        "tr": "Urfa kebap"
+      },
+      "currency": "EUR",
+      "historicalPrice": 11.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "pistachio-adana",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Adana kebabs ar pistācijām",
+        "en": "Pistachio Adana kebab",
+        "ru": "Адана кебаб с фисташками",
+        "tr": "Fıstıklı Adana kebap"
+      },
+      "currency": "EUR",
+      "historicalPrice": 13.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "eggplant-kebab",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Baklažānu kebabs",
+        "en": "Eggplant kebab",
+        "ru": "Кебаб с баклажанами",
+        "tr": "Patlıcan kebabı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 14.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "beyti",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Beyti kebabs",
+        "en": "Beyti kebab",
+        "ru": "Бейти кебаб",
+        "tr": "Beyti kebabı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 13.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "iskender",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "İskender kebabs",
+        "en": "İskender kebab",
+        "ru": "Искендер кебаб",
+        "tr": "İskender kebap"
+      },
+      "currency": "EUR",
+      "historicalPrice": 12.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sofra-kofte",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Sofra kotletes Köfte",
+        "en": "Sofra köfte",
+        "ru": "Кёфте Софра",
+        "tr": "Sofra köfte"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lamb-skewer",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Jēra gaļas iesms Kuşbaşı",
+        "en": "Lamb skewers",
+        "ru": "Шашлык из баранины",
+        "tr": "Kuzu kuşbaşı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 14.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "beef-skewer",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Liellopa gaļas iesms Kuşbaşı",
+        "en": "Beef skewers",
+        "ru": "Шашлык из говядины",
+        "tr": "Dana kuşbaşı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 14.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-wings",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Vistas spārni",
+        "en": "Chicken wings",
+        "ru": "Куриные крылья",
+        "tr": "Tavuk kanat"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-skewer",
+      "category": "grill",
+      "sourceImageId": "grill",
+      "names": {
+        "lv": "Vistas iesmi",
+        "en": "Chicken skewers",
+        "ru": "Куриный шашлык",
+        "tr": "Tavuk şiş"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "mixed-grill",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Sofra jauktā grila plate",
+        "en": "Sofra mixed grill",
+        "ru": "Ассорти гриль Софра",
+        "tr": "Sofra karışık ızgara"
+      },
+      "currency": "EUR",
+      "historicalPrice": null,
+      "variants": [
+        {
+          "guests": 1,
+          "historicalPrice": 15.9
+        },
+        {
+          "guests": 2,
+          "historicalPrice": 28
+        },
+        {
+          "guests": 4,
+          "historicalPrice": 49
+        }
+      ],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-pirzola",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Vistas pirzola",
+        "en": "Chicken pirzola",
+        "ru": "Куриная отбивная",
+        "tr": "Tavuk pirzola"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lamb-pirzola",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Jēra pirzola",
+        "en": "Lamb chops",
+        "ru": "Бараньи отбивные",
+        "tr": "Kuzu pirzola"
+      },
+      "currency": "EUR",
+      "historicalPrice": 13.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "liver-skewer",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Aknu iesmiņš",
+        "en": "Liver skewers",
+        "ru": "Шашлык из печени",
+        "tr": "Ciğer şiş"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-doner",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Vistas döner plate",
+        "en": "Chicken döner plate",
+        "ru": "Тарелка куриного дёнера",
+        "tr": "Tavuk döner tabağı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "doner-bread",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Döner maizē",
+        "en": "Döner in bread",
+        "ru": "Дёнер в хлебе",
+        "tr": "Ekmek arası döner"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "adana-durum",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Adana dürüm",
+        "en": "Adana dürüm",
+        "ru": "Адана дюрюм",
+        "tr": "Adana dürüm"
+      },
+      "currency": "EUR",
+      "historicalPrice": 8.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "beef-lamb-durum",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Liellopa/jēra dürüm",
+        "en": "Beef/lamb dürüm",
+        "ru": "Дюрюм с говядиной/бараниной",
+        "tr": "Dana/kuzu dürüm"
+      },
+      "currency": "EUR",
+      "historicalPrice": 9.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "liver-durum",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Aknu dürüm",
+        "en": "Liver dürüm",
+        "ru": "Дюрюм с печенью",
+        "tr": "Ciğer dürüm"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "falafel-durum",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Falafela dürüm",
+        "en": "Falafel dürüm",
+        "ru": "Дюрюм с фалафелем",
+        "tr": "Falafel dürüm"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-durum",
+      "category": "grill",
+      "sourceImageId": "grill2",
+      "names": {
+        "lv": "Vistas dürüm",
+        "en": "Chicken dürüm",
+        "ru": "Куриный дюрюм",
+        "tr": "Tavuk dürüm"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lamb-guvec",
+      "category": "clay-pots",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Jēra güveç",
+        "en": "Lamb güveç",
+        "ru": "Гювеч с бараниной",
+        "tr": "Kuzu güveç"
+      },
+      "currency": "EUR",
+      "historicalPrice": 12.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "beef-guvec",
+      "category": "clay-pots",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Liellopa güveç",
+        "en": "Beef güveç",
+        "ru": "Гювеч с говядиной",
+        "tr": "Dana güveç"
+      },
+      "currency": "EUR",
+      "historicalPrice": 11.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "chicken-guvec",
+      "category": "clay-pots",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Vistas güveç",
+        "en": "Chicken güveç",
+        "ru": "Гювеч с курицей",
+        "tr": "Tavuk güveç"
+      },
+      "currency": "EUR",
+      "historicalPrice": 10.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sofra-guvec",
+      "category": "clay-pots",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Sofra güveç",
+        "en": "Sofra güveç",
+        "ru": "Гювеч Софра",
+        "tr": "Sofra güveç"
+      },
+      "currency": "EUR",
+      "historicalPrice": 11.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "rice",
+      "category": "sides",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Rīsi ar aunazirņiem",
+        "en": "Rice with chickpeas",
+        "ru": "Рис с нутом",
+        "tr": "Nohutlu pilav"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "bulgur",
+      "category": "sides",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Bulgurs ar papriku",
+        "en": "Bulgur with peppers",
+        "ru": "Булгур с перцем",
+        "tr": "Biberli bulgur"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "fries",
+      "category": "sides",
+      "sourceImageId": "clay",
+      "names": {
+        "lv": "Frī kartupeļi",
+        "en": "Fries",
+        "ru": "Картофель фри",
+        "tr": "Patates kızartması"
+      },
+      "currency": "EUR",
+      "historicalPrice": 3,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kids-chicken",
+      "category": "kids",
+      "sourceImageId": "kids",
+      "names": {
+        "lv": "Vistas iesmi bērniem",
+        "en": "Kids’ chicken skewers",
+        "ru": "Детский куриный шашлык",
+        "tr": "Çocuk tavuk şiş"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kids-kofte",
+      "category": "kids",
+      "sourceImageId": "kids",
+      "names": {
+        "lv": "Kotletes bērniem",
+        "en": "Kids’ meatballs",
+        "ru": "Детские котлеты",
+        "tr": "Çocuk köfte"
+      },
+      "currency": "EUR",
+      "historicalPrice": 7.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kids-burger",
+      "category": "kids",
+      "sourceImageId": "kids",
+      "names": {
+        "lv": "Sofra bērnu burgers",
+        "en": "Sofra kids’ burger",
+        "ru": "Детский бургер Софра",
+        "tr": "Sofra çocuk burger"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "baklava",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Baklava ar pistācijām",
+        "en": "Pistachio baklava",
+        "ru": "Фисташковая пахлава",
+        "tr": "Fıstıklı baklava"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "midye",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Midye baklava ar saldējumu",
+        "en": "Midye baklava with ice cream",
+        "ru": "Пахлава мидье с мороженым",
+        "tr": "Dondurmalı midye baklava"
+      },
+      "currency": "EUR",
+      "historicalPrice": 6,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cold-baklava",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Aukstā baklava ar pistācijām",
+        "en": "Cold pistachio baklava",
+        "ru": "Холодная фисташковая пахлава",
+        "tr": "Fıstıklı soğuk baklava"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "kunefe",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Künefe ar saldējumu",
+        "en": "Künefe with ice cream",
+        "ru": "Кюнефе с мороженым",
+        "tr": "Dondurmalı künefe"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "rice-pudding",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Cepts rīsu pudiņš",
+        "en": "Baked rice pudding",
+        "ru": "Запечённый рисовый пудинг",
+        "tr": "Fırın sütlaç"
+      },
+      "currency": "EUR",
+      "historicalPrice": 4.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "trilece",
+      "category": "desserts",
+      "sourceImageId": "dessert",
+      "names": {
+        "lv": "Trileçe",
+        "en": "Trileçe",
+        "ru": "Трилече",
+        "tr": "Trileçe"
+      },
+      "currency": "EUR",
+      "historicalPrice": 5.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "tea",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Turku tēja",
+        "en": "Turkish tea",
+        "ru": "Турецкий чай",
+        "tr": "Türk çayı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "linden-tea",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Liepziedu tēja",
+        "en": "Linden tea",
+        "ru": "Липовый чай",
+        "tr": "Ihlamur çayı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "apple-tea",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Ābolu tēja",
+        "en": "Apple tea",
+        "ru": "Яблочный чай",
+        "tr": "Elma çayı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "pomegranate-tea",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Granātābolu tēja",
+        "en": "Pomegranate tea",
+        "ru": "Гранатовый чай",
+        "tr": "Nar çayı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "coffee",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Turku kafija",
+        "en": "Turkish coffee",
+        "ru": "Турецкий кофе",
+        "tr": "Türk kahvesi"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "ayran",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Airans",
+        "en": "Ayran",
+        "ru": "Айран",
+        "tr": "Ayran"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "lemonade",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Mājas limonāde",
+        "en": "Homemade lemonade",
+        "ru": "Домашний лимонад",
+        "tr": "Ev yapımı limonata"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "orange-fresh",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Svaigi spiesta apelsīnu sula",
+        "en": "Fresh orange juice",
+        "ru": "Свежевыжатый апельсиновый сок",
+        "tr": "Taze portakal suyu"
+      },
+      "currency": "EUR",
+      "historicalPrice": 3.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "compote",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Žāvētu aprikožu un rozīņu kompots",
+        "en": "Apricot and raisin compote",
+        "ru": "Компот из кураги и изюма",
+        "tr": "Kuru kayısı ve üzüm hoşafı"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "apple-juice",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Ābolu sula",
+        "en": "Apple juice",
+        "ru": "Яблочный сок",
+        "tr": "Elma suyu"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "orange-juice",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Apelsīnu sula",
+        "en": "Orange juice",
+        "ru": "Апельсиновый сок",
+        "tr": "Portakal suyu"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "tomato-juice",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Tomātu sula",
+        "en": "Tomato juice",
+        "ru": "Томатный сок",
+        "tr": "Domates suyu"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "water",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Ūdens",
+        "en": "Water",
+        "ru": "Вода",
+        "tr": "Su"
+      },
+      "currency": "EUR",
+      "historicalPrice": 1.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "salgam",
+      "category": "drinks",
+      "sourceImageId": "drink",
+      "names": {
+        "lv": "Šalgams",
+        "en": "Şalgam",
+        "ru": "Шалгам",
+        "tr": "Şalgam"
+      },
+      "currency": "EUR",
+      "historicalPrice": 1.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "rose-sherbet",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Rožu šerbets",
+        "en": "Rose sherbet",
+        "ru": "Розовый шербет",
+        "tr": "Gül şerbeti"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cherry-rose",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Ķiršu–rožu šerbets",
+        "en": "Cherry and rose sherbet",
+        "ru": "Вишнёво-розовый шербет",
+        "tr": "Vişne ve gül şerbeti"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "hibiscus",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Hibiska šerbets",
+        "en": "Hibiscus sherbet",
+        "ru": "Шербет из гибискуса",
+        "tr": "Hibiskus şerbeti"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "tamarind",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Tamarindas šerbets",
+        "en": "Tamarind sherbet",
+        "ru": "Тамариндовый шербет",
+        "tr": "Demirhindi şerbeti"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "zandukeli",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Gruzijas limonāde Zandukeli",
+        "en": "Zandukeli Georgian lemonade",
+        "ru": "Грузинский лимонад Zandukeli",
+        "tr": "Zandukeli Gürcü limonatası"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2.5,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cola-zero",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Cola Zero",
+        "en": "Cola Zero",
+        "ru": "Cola Zero",
+        "tr": "Cola Zero"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "cola",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Cola",
+        "en": "Cola",
+        "ru": "Cola",
+        "tr": "Cola"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "fanta",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Fanta",
+        "en": "Fanta",
+        "ru": "Fanta",
+        "tr": "Fanta"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "sprite",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Sprite",
+        "en": "Sprite",
+        "ru": "Sprite",
+        "tr": "Sprite"
+      },
+      "currency": "EUR",
+      "historicalPrice": 2,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    },
+    {
+      "id": "beypazari",
+      "category": "drinks",
+      "sourceImageId": "sherbet",
+      "names": {
+        "lv": "Beypazarı soda",
+        "en": "Beypazarı mineral water",
+        "ru": "Минеральная вода Beypazarı",
+        "tr": "Beypazarı maden suyu"
+      },
+      "currency": "EUR",
+      "historicalPrice": 1.9,
+      "variants": [],
+      "ownerApproved": false,
+      "allergens": null,
+      "dietaryTags": null,
+      "imageId": null
+    }
+  ]
+}

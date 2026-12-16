@@ -1,0 +1,45 @@
+// Natural dimensions of the largest render and available widths
+export const photos = {
+  hummus: [620, 620, 420],
+  lentil: [620, 620, 420],
+  guvec: [620, 620, 420],
+  coffee: [620, 620, 420],
+  feast: [1992, 941, 1280, 1672],
+  breakfast: [620, 620, 420],
+  pide: [620, 620, 420],
+  manti: [620, 620, 420],
+  kunefe: [620, 620, 420],
+  sweets: [1536, 1024, 520, 960],
+  fire: [1536, 1024, 520, 960],
+  sharing: [1024, 1280, 520],
+  grill: [940, 800, 520],
+}
+export const dishArt = {
+  hummus: 'hummus',
+  lentil: 'lentil',
+  'lamb-guvec': 'guvec',
+  coffee: 'coffee',
+  'breakfast-platter': 'breakfast',
+  'mixed-grill': 'grill',
+  adana: 'fire',
+  'kavurma-pide': 'pide',
+  manti: 'manti',
+  tea: 'sweets',
+  baklava: 'sweets',
+  kunefe: 'kunefe',
+}
+export const gallery = ['sharing', 'breakfast', 'pide', 'fire', 'grill', 'manti', 'sweets', 'kunefe']
+export const dishDescription = {
+  hummus: 'hummusCopy',
+  lentil: 'lentilCopy',
+  'lamb-guvec': 'guvecCopy',
+  coffee: 'coffeeCopy',
+  'breakfast-platter': 'breakfastCopy',
+  'mixed-grill': 'grillCopy',
+  adana: 'fireCopyShort',
+  'kavurma-pide': 'pideCopy',
+  manti: 'mantiCopy',
+  tea: 'sweetCopy',
+  baklava: 'sweetCopy',
+  kunefe: 'kunefeCopy',
+}

@@ -1,0 +1,303 @@
+{
+  "version": "160.0.8195.19",
+  "config": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "deviceScaleFactor": 2,
+    "isMobile": true,
+    "hasTouch": true
+  },
+  "network": {
+    "offline": false,
+    "latency": 150,
+    "downloadThroughput": 200000,
+    "uploadThroughput": 93750
+  },
+  "cpu": 4,
+  "tests": [
+    {
+      "run": 1,
+      "resources": [
+        [
+          "",
+          12238
+        ],
+        [
+          "mobile-820.avif",
+          55334
+        ],
+        [
+          "index-CNvPAv6z.js",
+          106328
+        ],
+        [
+          "weave.svg",
+          726
+        ],
+        [
+          "grain.svg",
+          558
+        ],
+        [
+          "noto-sans-latin-wght-normal.woff2",
+          32908
+        ],
+        [
+          "cormorant-garamond-latin-wght-normal.woff2",
+          32636
+        ],
+        [
+          "noto-sans-latin-ext-wght-normal.woff2",
+          6972
+        ],
+        [
+          "weave.svg",
+          1000
+        ],
+        [
+          "walnut.webp",
+          26238
+        ],
+        [
+          "cormorant-garamond-latin-wght-italic.woff2",
+          33976
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-italic.woff2",
+          6264
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-normal.woff2",
+          6260
+        ],
+        [
+          "plate.webp",
+          18380
+        ],
+        [
+          "breakfast.webp",
+          82538
+        ],
+        [
+          "grill.webp",
+          84142
+        ],
+        [
+          "glass.webp",
+          18410
+        ],
+        [
+          "pide-620.webp",
+          117230
+        ],
+        [
+          "fire-960.webp",
+          122656
+        ]
+      ],
+      "bytes": 764794,
+      "lcp": 1592,
+      "shiftSum": 0.004919478553210125,
+      "longTasks": [],
+      "events": [
+        32,
+        32,
+        32,
+        40,
+        40,
+        40
+      ],
+      "lcpElement": "IMG"
+    },
+    {
+      "run": 2,
+      "resources": [
+        [
+          "",
+          12238
+        ],
+        [
+          "mobile-820.avif",
+          55334
+        ],
+        [
+          "index-CNvPAv6z.js",
+          106328
+        ],
+        [
+          "weave.svg",
+          726
+        ],
+        [
+          "grain.svg",
+          558
+        ],
+        [
+          "noto-sans-latin-wght-normal.woff2",
+          32908
+        ],
+        [
+          "cormorant-garamond-latin-wght-normal.woff2",
+          32636
+        ],
+        [
+          "noto-sans-latin-ext-wght-normal.woff2",
+          6972
+        ],
+        [
+          "weave.svg",
+          1000
+        ],
+        [
+          "walnut.webp",
+          26238
+        ],
+        [
+          "cormorant-garamond-latin-wght-italic.woff2",
+          33976
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-italic.woff2",
+          6264
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-normal.woff2",
+          6260
+        ],
+        [
+          "breakfast.webp",
+          82538
+        ],
+        [
+          "glass.webp",
+          18410
+        ],
+        [
+          "plate.webp",
+          18380
+        ],
+        [
+          "grill.webp",
+          84142
+        ],
+        [
+          "pide-620.webp",
+          117230
+        ],
+        [
+          "fire-960.webp",
+          122656
+        ]
+      ],
+      "bytes": 764794,
+      "lcp": 1572,
+      "shiftSum": 0.004919478553210125,
+      "longTasks": [],
+      "events": [
+        32,
+        32,
+        32,
+        40,
+        40,
+        40
+      ],
+      "lcpElement": "IMG"
+    },
+    {
+      "run": 3,
+      "resources": [
+        [
+          "",
+          12238
+        ],
+        [
+          "mobile-820.avif",
+          55334
+        ],
+        [
+          "index-CNvPAv6z.js",
+          106328
+        ],
+        [
+          "weave.svg",
+          726
+        ],
+        [
+          "grain.svg",
+          558
+        ],
+        [
+          "noto-sans-latin-wght-normal.woff2",
+          32908
+        ],
+        [
+          "cormorant-garamond-latin-wght-normal.woff2",
+          32636
+        ],
+        [
+          "noto-sans-latin-ext-wght-normal.woff2",
+          6972
+        ],
+        [
+          "weave.svg",
+          1000
+        ],
+        [
+          "walnut.webp",
+          26238
+        ],
+        [
+          "cormorant-garamond-latin-wght-italic.woff2",
+          33976
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-italic.woff2",
+          6264
+        ],
+        [
+          "cormorant-garamond-latin-ext-wght-normal.woff2",
+          6260
+        ],
+        [
+          "breakfast.webp",
+          82538
+        ],
+        [
+          "grill.webp",
+          84142
+        ],
+        [
+          "glass.webp",
+          18410
+        ],
+        [
+          "plate.webp",
+          18380
+        ],
+        [
+          "pide-620.webp",
+          117230
+        ],
+        [
+          "fire-960.webp",
+          122656
+        ]
+      ],
+      "bytes": 764794,
+      "lcp": 1576,
+      "shiftSum": 0.004919478553210125,
+      "longTasks": [],
+      "events": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "lcpElement": "IMG"
+    }
+  ]
+}
