@@ -66,7 +66,6 @@ export function Setting({ t, dish, guests }) {
           )
         })}
       </div>
-      <figcaption>{t.artNote}</figcaption>
     </figure>
   )
 }

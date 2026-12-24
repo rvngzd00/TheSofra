@@ -32,7 +32,6 @@ export function Photo({
   t,
   priority = false,
   sizes = '(max-width:760px) 100vw, 50vw',
-  caption = true,
 }) {
   const ref = useDepth()
   const [width, height, ...other] = photos[name]
@@ -50,7 +49,6 @@ export function Photo({
         sizes={sizes}
         alt={t[name + 'Alt']}
       />
-      {caption && <figcaption>{t.illustration}</figcaption>}
     </figure>
   )
 }

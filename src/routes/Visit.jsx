@@ -100,7 +100,6 @@ export function Visit({ t, home = false }) {
                 <a href={'tel:' + venue.phoneCandidate}>{phone}</a>
               </div>
               <p className="notice">
-                {t.socials} ·{' '}
                 <a href={venue.instagram} target="_blank" rel="noreferrer">
                   Instagram
                 </a>{' '}

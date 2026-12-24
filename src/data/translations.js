@@ -13,13 +13,6 @@ export default {
   // Last words set in italic in the hero.
   last: ['vienmēr ir vieta.', 'at the table.', 'найдётся место.', 'yeriniz var.'],
   scroll: ['Tālāk', 'Discover more', 'Дальше', 'Keşfet'],
-  illustration: ['Ēdienu ilustrācija', 'Food illustration', 'Иллюстрация блюд', 'Yemek illüstrasyonu'],
-  artNote: [
-    'Ilustrācija neatspoguļo porcijas lielumu.',
-    'Illustration only. Portions may differ.',
-    'Иллюстрация не отражает размер порции.',
-    'Çizim porsiyon büyüklüğünü göstermez.',
-  ],
   breakfastAlt: [
     'Menemens, sezama kliņģeris un tēja',
     'Menemen, sesame simit and tea',
@@ -80,12 +73,6 @@ export default {
     'В праздники уточняйте часы работы по телефону.',
     'Bayram ve tatil günleri için lütfen arayın.',
   ],
-  socials: [
-    'Neapstiprināti profili',
-    'Unverified profiles',
-    'Неподтверждённые профили',
-    'Doğrulanmamış hesaplar',
-  ],
   categoryLabel: ['Kategorijas', 'Categories', 'Категории', 'Kategoriler'],
   results: ['Atrasti ēdieni', 'Dishes found', 'Найдено блюд', 'Bulunan yemekler'],
   storyTitle: ['Viens galds visiem', 'A table to share', 'За общим столом', 'Bir sofrada buluşalım'],
@@ -100,12 +87,6 @@ export default {
     'Two dishes tell that story here. The breakfast platter and Sofra mixed grill each appear on the menu for one, two or four guests.',
     'В меню это отражено в двух блюдах. Турецкий завтрак и ассорти гриль можно найти в вариантах на одного, двоих и четверых.',
     'Menüdeki Türk kahvaltısı ve Sofra karışık ızgara bir, iki veya dört kişilik seçenekleriyle bu geleneği yansıtır.',
-  ],
-  galleryNote: [
-    'Šajā privātajā priekšskatījumā vēl nav restorāna apstiprinātu fotogrāfiju.',
-    'This private preview is awaiting approved photographs from the restaurant.',
-    'Для этого закрытого показа ресторан ещё не утвердил фотографии.',
-    'Bu özel ön izleme için restoranın onayladığı fotoğraflar bekleniyor.',
   ],
   galleryTitle: ['Pie galda Rīgā', 'At the table in Riga', 'За столом в Риге', 'Riga’da sofrada'],
   location: ['Adrese', 'Address', 'Адрес', 'Adres'],

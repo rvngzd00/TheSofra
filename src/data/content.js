@@ -1,6 +1,6 @@
-import menu from '../../The_Sofra_Codex_Pack/data/menu.json' with { type: 'json' }
-import copy from '../../The_Sofra_Codex_Pack/data/copy.json' with { type: 'json' }
-import venue from '../../The_Sofra_Codex_Pack/data/venue.json' with { type: 'json' }
+import menu from '../../content/menu.json' with { type: 'json' }
+import copy from '../../content/copy.json' with { type: 'json' }
+import venue from '../../content/venue.json' with { type: 'json' }
 import extra from './translations.js'
 
 export { venue }
@@ -54,6 +54,6 @@ export function metadata(t, slug) {
   }
   return {
     title: labels[slug] + ' · ' + venue.name + ' · ' + address,
-    description: descriptions[slug] + ' ' + t.preview,
+    description: descriptions[slug],
   }
 }

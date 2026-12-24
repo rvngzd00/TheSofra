@@ -34,9 +34,6 @@ export function Atmosphere({ t }) {
       <p className="label ornament">{t.atmosphere}</p>
       <h1>{t.galleryTitle}</h1>
       <p>{t.galleryLead}</p>
-      <p className="gallery-note notice">
-        {t.galleryLabel}. {t.galleryNote}
-      </p>
       <div className="gallery">
         {gallery.map((name, i) => (
           <button
@@ -75,7 +72,6 @@ export function Atmosphere({ t }) {
           </button>
           <div aria-live="polite">
             {index + 1} / {gallery.length} · {t[gallery[index] + 'Alt']}
-            <small>{t.illustration}</small>
           </div>
           <button className="icon" aria-label={t.next} onClick={() => step(1)}>
             <ArrowRight />

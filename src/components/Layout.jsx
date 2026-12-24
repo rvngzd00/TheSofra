@@ -139,7 +139,6 @@ export function Footer({ t }) {
           <span>{address}</span>
           <a href={'tel:' + venue.phoneCandidate}>{phone}</a>
           <span>
-            {t.socials} ·{' '}
             <a target="_blank" rel="noreferrer" href={venue.instagram}>
               Instagram
             </a>{' '}
@@ -149,7 +148,7 @@ export function Footer({ t }) {
             </a>
           </span>
         </div>
-        <p className="notice">{t.preview}</p>
+        <strong className="site-signature">CRAFTED BY RVNGZD®</strong>
       </div>
     </footer>
   )

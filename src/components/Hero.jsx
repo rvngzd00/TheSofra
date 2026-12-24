@@ -93,7 +93,6 @@ export function Hero({ t }) {
         </div>
       </div>
       <Spread t={t} />
-      <small className="caption">{t.illustration}</small>
     </section>
   )
 }

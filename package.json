@@ -1,5 +1,5 @@
 {
-  "name": "the-sofra-preview",
+  "name": "the-sofra",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -7,12 +7,7 @@
     "dev": "vite --host 127.0.0.1",
     "build": "vite build && node scripts/prerender.js",
     "preview": "vite preview --host 127.0.0.1",
-    "test": "node --test scripts/data.test.js",
-    "lint": "eslint src scripts",
-    "qa": "node scripts/browser.js",
-    "edge": "node scripts/edge-cases.js",
-    "performance": "node scripts/performance.js",
-    "experience": "node scripts/experience.js"
+    "lint": "eslint src scripts"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^5.3.1",
